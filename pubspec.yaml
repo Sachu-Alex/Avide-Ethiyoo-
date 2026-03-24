@@ -1,0 +1,56 @@
+name: avide_ethiyo
+description: "Avide Ethiyoo - Smart Location Alerts & Auto Check-ins"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # Local Database
+  hive_flutter: ^1.1.0
+
+  # Location
+  geolocator: ^13.0.1
+
+  # Notifications
+  flutter_local_notifications: ^17.2.4
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Maps (OpenStreetMap – no API key required)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Geocoding via Nominatim
+  http: ^1.2.2
+
+  # Messaging
+  url_launcher: ^6.3.0
+
+  # Utilities
+  uuid: ^4.4.2
+  intl: ^0.19.0
+
+  # Fonts & Preferences
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
